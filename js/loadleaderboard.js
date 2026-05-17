@@ -12,7 +12,7 @@ export async function loadleaderboard() {
     const { data, error } = await supabase
         .from("leaderboard")
         .select("username, points")
-        .order("points", { ascending: false }); // ← sort by points, not id
+        .order("points", { ascending: false });
 
     if (error) {
         console.error(error);

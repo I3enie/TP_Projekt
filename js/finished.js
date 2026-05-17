@@ -6,7 +6,7 @@ const SUPABASE_ANON_KEY =
 
 const supabase = createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
 
-// We export the function so HTML can import it
+
 export async function loadMatches(status) {
 
     const container = document.getElementById(`match-list-${status}`);
